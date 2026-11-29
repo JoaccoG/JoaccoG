@@ -34,7 +34,7 @@ An interactive essay on cellular automata. Six live WebGPU simulations, ending i
 ---
 
 <div align="center">
-
-<sub>Joaquín Godoy · AI Software Engineer</sub>
-
+  <sub>
+    <a href="https://joaquingodoy.com">Joaquín Godoy <img src="https://api.iconify.design/lucide/arrow-up-right.svg?color=%234493f8" width="10" height="10" alt=""></a> · Software Engineer
+  </sub>
 </div>
