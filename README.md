@@ -7,10 +7,13 @@
 <img src="https://media.giphy.com/media/ghH2IM8IvG9Hh6No0r/giphy.gif" width="400" align="right"/>
 
 I never sleep.<br>
-I create Software: APIs, apps, backend, frontend and AI stuff.<br>
-Passionate about music, video games and, of course, software.<br>
-My journey began at 15 years old (2014), when I developed a Java-based server for a game with two friends as a hobby, where I programmed the server plugins and kept it running, and although we quit and abandoned the project 2 years later, my curiosity for programming was already there and led me to enroll in Computer Science after I finished high school.<br><br>
-Nowadays, I love studying, reading, listening to podcasts, and experimenting with new technologies all the time.
+
+Software, music, video games, computer science, and an endless curiosity about how things work.<br>
+Most hobbies eventually turn into side projects, and most questions lead to a rabbit hole worth exploring.<br>
+
+I started programming in 2014, at the age of 15, when two friends and I decided to run a pretty successful Minecraft server for fun. My role was to develop its custom plugins and keep everything running. We eventually abandoned the project a couple of years later, but my curiosity for programming stuck around and led me to study Computer Science after high school.<br>
+
+Beyond software and my day-to-day work, much of my free time goes into reading, studying, gaming, listening to music/podcasts, and exploring topics like economics and politics.
 
 <br>
 
