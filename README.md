@@ -9,9 +9,10 @@
 I never sleep.<br>
 
 Software, music, video games, computer science, and an endless curiosity about how things work.<br>
-Most hobbies eventually turn into side projects, and most questions lead to a rabbit hole worth exploring.<br>
+Most of my hobbies eventually turn into side projects.<br>
 
-I started programming in 2014, at the age of 15, when two friends and I decided to run a pretty successful Minecraft server for fun. My role was to develop its custom plugins and keep everything running. We eventually abandoned the project a couple of years later, but my curiosity for programming stuck around and led me to study Computer Science after high school.<br>
+I started programming in 2014, at the age of 15, when two friends and I decided to run a pretty successful Minecraft server for fun. My role was to develop its custom plugins and keep everything running.<br>
+We eventually abandoned the project a couple of years later, but my curiosity for programming stuck around and led me to study Computer Science after high school.<br>
 
 Beyond software and my day-to-day work, much of my free time goes into reading, studying, gaming, listening to music/podcasts, and exploring topics like economics and politics.
 
