@@ -1,6 +1,5 @@
 <div align='center'>
-  <h3>Joaquín Godoy</h3>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1200&pause=1800&color=F7F7F7&center=true&vCenter=true&width=520&lines=Software+Engineer;All+the+code+that%27s+fit+to+ship;A+matter+of+implementation;The+importance+of+being+typed;Everything+is+a+design+decision;An+ongoing+experiment+in+simplicity"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1200&pause=1800&color=F7F7F7&center=true&vCenter=true&width=520&lines=All+the+code+that%27s+fit+to+ship;A+matter+of+implementation;The+importance+of+being+typed;Everything+is+a+design+decision;An+ongoing+experiment+in+simplicity"/>
 </div>
 
 ## 📝 About me
